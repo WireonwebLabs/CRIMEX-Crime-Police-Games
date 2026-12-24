@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/CRIMEX-Crime-Police-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/CRIMEX-Crime-Police-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**CRIMEX** — Epic police chases, crime battles, escapes & detective missions.
+**CRIMEX** — Perseguições policiais épicas, batalhas criminais, fugas e missões de detetive.
 
-[**⬇ Download CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/crimex)
+[**⬇ Baixar CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [Site](https://wireonweblabs.netlify.app/app/crimex)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="CRIMEX banner" />
@@ -22,11 +22,11 @@
 
 ## Recursos
 
-- **Structured Missions:** Complete action-oriented combat sequences and strategic movement objectives.
-- **Investigation Mechanics:** Step into a investigator role to analyze complex virtual cases and track down targets.
-- **Strategic Progression:** Build out your operational base or lead specialized tactical response units.
-- **Dynamic Environment:** Explore a detailed city rendering featuring an active day and night lighting cycle.
-- **Multiple Game Modes:** Engage with Story Campaigns, Free Roam exploration, and multiplayer setups.
+- **Missões Estruturadas:** Complete sequências de combate orientadas para a ação e objetivos de movimento estratégico.
+- **Mecânica de Investigação:** Assuma o papel de investigador para analisar casos virtuais complexos e rastrear alvos.
+- **Progressão Estratégica:** Construa sua base operacional ou lidere unidades de resposta tática especializadas.
+- **Ambiente Dinâmico:** Explore uma renderização detalhada da cidade com um ciclo ativo de iluminação diurna e noturna.
+- **Vários modos de jogo:** Envolva-se com campanhas de história, exploração de Free Roam e configurações multijogador.
 
 ## Como instalar
 
@@ -39,4 +39,4 @@
 
 Criado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Suporte: wireonweblabs@gmail.com
 
-<sub>Palavras-chave: crimex, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Palavras-chave: crimex, casuais e esportivos, jogos android, jogos para celular, baixar apk</sub>

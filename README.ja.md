@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/CRIMEX-Crime-Police-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/CRIMEX-Crime-Police-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**CRIMEX** — Epic police chases, crime battles, escapes & detective missions.
+**CRIMEX** — 壮大な警察の追跡、犯罪との戦い、脱出、探偵ミッション。
 
-[**⬇ Download CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/crimex)
+[**⬇ CRIMEX APK をダウンロード**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/crimex)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="CRIMEX banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Structured Missions:** Complete action-oriented combat sequences and strategic movement objectives.
-- **Investigation Mechanics:** Step into a investigator role to analyze complex virtual cases and track down targets.
-- **Strategic Progression:** Build out your operational base or lead specialized tactical response units.
-- **Dynamic Environment:** Explore a detailed city rendering featuring an active day and night lighting cycle.
-- **Multiple Game Modes:** Engage with Story Campaigns, Free Roam exploration, and multiplayer setups.
+- **構造化されたミッション:** アクション重視の戦闘シーンや戦略的な移動目標を達成しましょう。
+- **調査の仕組み:** 捜査官の役割を担い、複雑な仮想ケースを分析し、ターゲットを追跡しましょう。
+- **戦略的進展:** 作戦本部を構築するか、特殊部隊を率いてください。
+- **ダイナミックな環境:** 昼夜の明暗サイクルが再現された、詳細な都市のレンダリングをご覧ください。
+- **マルチプレイゲームモード:** ストーリーキャンペーン、フリーローミング探索、マルチプレイヤー設定に参加しましょう。
 
 ## インストール方法
 

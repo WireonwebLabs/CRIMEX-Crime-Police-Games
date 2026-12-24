@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/CRIMEX-Crime-Police-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/CRIMEX-Crime-Police-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**CRIMEX** — Epic police chases, crime battles, escapes & detective missions.
+**CRIMEX** — Эпические полицейские погони, криминальные сражения, побеги и детективные миссии.
 
-[**⬇ Download CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [Все версии](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/crimex)
+[**⬇ Скачать CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [Все версии](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/crimex)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="CRIMEX banner" />
@@ -22,11 +22,11 @@
 
 ## Возможности
 
-- **Structured Missions:** Complete action-oriented combat sequences and strategic movement objectives.
-- **Investigation Mechanics:** Step into a investigator role to analyze complex virtual cases and track down targets.
-- **Strategic Progression:** Build out your operational base or lead specialized tactical response units.
-- **Dynamic Environment:** Explore a detailed city rendering featuring an active day and night lighting cycle.
-- **Multiple Game Modes:** Engage with Story Campaigns, Free Roam exploration, and multiplayer setups.
+- **Структурированные миссии:** Выполняйте боевые последовательности, ориентированные на действия, и выполняйте стратегические задачи движения.
+- **Механика расследования:** Возьмите на себя роль следователя, чтобы анализировать сложные виртуальные дела и выслеживать цели.
+- **Стратегическое развитие:** Создайте свою оперативную базу или возглавьте специализированные подразделения тактического реагирования.
+- **Динамическая среда:** Изучите детальную визуализацию города с активным циклом дневного и ночного освещения.
+- **Несколько режимов игры:** Участвуйте в сюжетных кампаниях, исследованиях в свободном режиме и многопользовательских режимах.
 
 ## Как установить
 

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/CRIMEX-Crime-Police-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/CRIMEX-Crime-Police-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**CRIMEX** — Epic police chases, crime battles, escapes & detective missions.
+**CRIMEX** — 史诗般的警察追捕、犯罪战斗、逃脱和侦探任务。
 
-[**⬇ Download CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [全部版本](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/crimex)
+[**⬇ 下载 CRIMEX APK**](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases/download/v15/CRIMEX-v15.apk) · [全部版本](https://github.com/WireonwebLabs/CRIMEX-Crime-Police-Games/releases) · [官方网站](https://wireonweblabs.netlify.app/app/crimex)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="CRIMEX banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Structured Missions:** Complete action-oriented combat sequences and strategic movement objectives.
-- **Investigation Mechanics:** Step into a investigator role to analyze complex virtual cases and track down targets.
-- **Strategic Progression:** Build out your operational base or lead specialized tactical response units.
-- **Dynamic Environment:** Explore a detailed city rendering featuring an active day and night lighting cycle.
-- **Multiple Game Modes:** Engage with Story Campaigns, Free Roam exploration, and multiplayer setups.
+- **结构化任务:** 完成以行动为导向的战斗序列和战略运动目标。
+- **调查机制:** 扮演调查员角色来分析复杂的虚拟案件并追踪目标。
+- **战略进展:** 建立你的作战基地或领导专门的战术响应部队。
+- **动态环境:** 探索详细的城市渲染，具有活跃的白天和夜间照明循环。
+- **多种游戏模式:** 参与故事战役、自由漫游探索和多人游戏设置。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: crimex, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: 犯罪克斯, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>
